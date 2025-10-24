@@ -1,0 +1,340 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background: #f7f7f7;
+  line-height: 1.6;
+}
+
+header {
+  background: #002855;
+  color: white;
+  padding: 1rem 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+#hero {
+  background: url('https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1200&q=60') center/cover;
+  color: white;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+#hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+section {
+  padding: 3rem 10%;
+  background: white;
+  margin: 1rem 0;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #002855;
+  margin-bottom: 1rem;
+  border-left: 4px solid #007bff;
+  padding-left: 10px;
+}
+
+.infos {
+  list-style: none;
+  margin-top: 1rem;
+  line-height: 1.8;
+}
+
+.project {
+  background: #f0f4ff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.project h3 {
+  color: #003366;
+}
+
+.project p {
+  margin-top: 0.5rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.hobby-card {
+  background: #f0f4ff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.hobby-card:hover {
+  transform: scale(1.02);
+}
+
+.hobby-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.hobby-card p {
+  padding: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.note {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #555;
+  text-align: center;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+#contact input,
+#contact textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #002855;
+  color: white;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+
+  #hero {
+    padding: 4rem 1rem;
+  }
+
+  #hero h2 {
+    font-size: 1.6rem;
+  }
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hero-text {
+  text-align: center;
+  max-width: 600px;
+}
+
+@media (min-width: 768px) {
+  .hero-content {
+    flex-direction: row;
+    gap: 2rem;
+    text-align: left;
+  }
+
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+#education {
+  background: #ffffff;
+  padding: 3rem 10%;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+.education-item {
+  border-left: 4px solid #007bff;
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.education-item h3 {
+  color: #003366;
+  margin-bottom: 0.2rem;
+}
+
+.education-item p {
+  margin-bottom: 0.4rem;
+}
+
+#competencias {
+  background: #ffffff;
+  padding: 3rem 10%;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+#competencias h2 {
+  color: #002855;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #007bff;
+  padding-left: 10px;
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.skill span {
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 0.3rem;
+  display: inline-block;
+}
+
+.bar {
+  background: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 14px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #007bff, #00b4ff);
+  border-radius: 20px;
+  transition: width 1s ease-in-out;
+}
+
+#experiencias {
+  background: #ffffff;
+  padding: 3rem 10%;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+#experiencias h2 {
+  color: #002855;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #007bff;
+  padding-left: 10px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #f0f4ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-card i {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 0.8rem;
+}
+
+.project-card h3 {
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+}
